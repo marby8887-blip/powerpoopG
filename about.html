@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Philippines Heroes Background</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#888;
+  color:#fff;
+  text-align:center;
+  font-style:italic;
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:#555;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  padding:5px 12px;
+  border:1px solid #eee;
+  border-radius:5px;
+}
+
+/* GRID */
+.content {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+  max-width:1100px;
+  margin:30px auto;
+}
+
+/* CARD */
+.card {
+  width:180px;
+  background:#444;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #eee;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  cursor:pointer;
+  min-height:280px;
+}
+
+/* CATEGORY */
+.category {
+  font-weight:bold;
+  color:#ffcc00;
+  margin-bottom:5px;
+}
+
+/* IMAGE */
+.card img {
+  width:100%;
+  height:120px;
+  object-fit:cover;
+  border-radius:5px;
+}
+
+/* TEXT */
+.card h3 {
+  font-size:14px;
+  margin:8px 0 5px;
+}
+
+.card p {
+  font-size:12px;
+  color:#ddd;
+  margin:2px 0;
+}
+
+/* RATING */
+.rating {
+  color:#ffd700;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="movies.html">History</a>
+  <a href="about.html">About</a>
+  <a href="details.html">Details</a>
+</nav>
+
+<h1>Philippine Heroes Library</h1>
+
+<div class="content">
+
+  <!-- JOSE RIZAL -->
+  <div class="card" onclick="goToPage('rizal.html')">
+
+    <div class="category">Rizal Monument</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Jose_Rizal_full.jpg">
+    <h3>José Rizal</h3>
+
+    <p>
+      National hero of the Philippines and author of
+      Noli Me Tangere and El Filibusterismo.
+    </p>
+
+  </div>
+
+  <!-- LAPU LAPU -->
+  <div class="card" onclick="goToPage('lapulapu.html')">
+
+    <div class="category">Lapu-Lapu Shrine</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/96/Lapulapu_2019_portrait.jpg">
+
+    <h3>Lapu-Lapu</h3>
+
+    <p>
+      Hero of Mactan who defeated Ferdinand Magellan
+      during the Battle of Mactan.
+    </p>
+
+  </div>
+
+  <!-- ANTONIO LUNA -->
+  <div class="card" onclick="goToPage('luna.html')">
+
+    <div class="category">Luna Monument</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Antonio_luna_small.jpg">
+
+    <h3>Antonio Luna</h3>
+
+    <p>
+      Brave Filipino general known for his intelligence
+      and leadership in war.
+    </p>
+
+  </div>
+
+  <!-- BONIFACIO -->
+  <div class="card" onclick="goToPage('bonifacio.html')">
+
+    <div class="category">Bonifacio Monument</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Andr%C3%A9s_Bonifacio_photo_%28cropped%29.jpg">
+
+    <h3>Andres Bonifacio</h3>
+
+    <p>
+      Founder of the Katipunan and leader of the
+      Philippine Revolution.
+    </p>
+
+  </div>
+
+  <!-- AGUINALDO -->
+  <div class="card" onclick="goToPage('aguinaldo.html')">
+
+    <div class="category">Aguinaldo Shrine</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Emilio_Aguinaldo_ca._1919_%28Restored%29.jpg">
+
+    <h3>Emilio Aguinaldo</h3>
+
+    <p>
+      First president of the Philippines during
+      the fight for independence.
+    </p>
+
+  </div>
+
+</div>
+
+<h1>Famous Philippine Monuments</h1>
+
+<div class="content">
+
+  <!-- RIZAL MONUMENT -->
+  <div class="card">
+
+    <div class="category">Manila</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rizal_Monument_%28Manila%2C_2024%29.jpg">
+
+    <h3>Rizal Monument</h3>
+
+    <p>
+      Located in Luneta Park, Manila and dedicated
+      to José Rizal.
+    </p>
+
+  </div>
+
+  <!-- LAPU LAPU SHRINE -->
+  <div class="card">
+
+    <div class="category">Cebu</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/34/Lapu_Lapu_statue_at_Mactan_Shrine_2013.jpg">
+
+    <h3>Lapu-Lapu Shrine</h3>
+
+    <p>
+      Built in honor of Lapu-Lapu in Mactan,
+      Cebu.
+    </p>
+
+  </div>
+
+  <!-- BONIFACIO MONUMENT -->
+  <div class="card">
+
+    <div class="category">Caloocan</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Bonifacio_monument_caloocan.JPG">
+
+    <h3>Bonifacio Monument</h3>
+
+    <p>
+      A monument dedicated to Andres Bonifacio
+      and the revolutionaries.
+    </p>
+
+  </div>
+
+  <!-- AGUINALDO SHRINE -->
+  <div class="card">
+
+    <div class="category">Cavite</div>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Emilio_Aguinaldo_Monument%2C_Kawit%2C_Cavite%2C_May_2023.jpg">
+
+    <h3>Aguinaldo Shrine</h3>
+
+    <p>
+      Historic shrine where Philippine independence
+      was declared.
+    </p>
+
+  </div>
+
+  <!-- LUNA MONUMENT -->
+  <div class="card">
+
+    <div class="category">La Union</div>
+
+    <img src="https://newsinfo.inquirer.net/files/2019/06/11luna.jpg">
+
+    <h3>Antonio Luna Monument</h3>
+
+    <p>
+      Monument dedicated to the brave General
+      Antonio Luna.
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+function goToPage(page) {
+  window.location.href = page;
+}
+</script>
+
+</body>
+</htm'l>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang ="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> The Philippines National History & Monument </title>
+
+    <style>
+body {
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:#888;
+  color:#fff;
+  text-align:center;
+  font-style:italic;
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:15px;
+  background:#555;
+}
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  font-weight:bold;
+  padding:5px 12px;
+  border:1px solid #eee;
+  border-radius:5px;
+}
+
+nav a:hover {
+  background:#e50914;
+}
+
+/* CONTENT */
+.content {
+  max-width:900px;
+  margin:40px auto;
+}
+
+/* CARDS */
+.card {
+  display:inline-block;
+  width:180px;
+  margin:10px;
+  background:#444;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #eee;
+  cursor:pointer;
+  position:relative;
+}
+
+.card img {
+  width:100%;
+  border-radius:5px;
+}
+
+.card h3 {
+  color:white;
+  font-size:14px;
+  margin-top:8px;
+}
+
+/* CATEGORY LABEL */
+.category {
+  position:absolute;
+  top:8px;
+  right:8px;
+  background:#e50914;
+  padding:3px 8px;
+  font-size:11px;
+  border-radius:4px;
+}
+</style>
+  </head>
+
+<body>
+  <div class="top intro">
+    <h1 style="background-color:black; text-align:center; font-size: 46px;"> About this website</h1><pre><em>To explore Philippine heroes,history,<br>and monuments for educational purposes.</em></pre><hr>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="movies.html">History</a>
+  <a href="about.html">About</a>
+  <a href="details.html">Details</a>
+</nav>
+
+<h1>Philippines National Heroes</h1>
+
+<div class="content">
+
+  <div class="card">
+    <div class="category">The National Hero</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c9/Jose_Rizal_full.jpg">
+    <h3>José Rizal</h3>
+  </div>
+
+  <div class="card">
+    <div class="category">Hero of Mactan</div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/9/96/Lapulapu_2019_portrait.jpg">
+    <h3>Lapu-Lapu</h3>
+  </div>
+
+  <div class="card">
+    <div class="category">Brave General</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/74/Antonio_luna_small.jpg">
+    <h3>Antonio Luna</h3>
+  </div>
+
+  <div class="card">
+    <div class="category">Father of Revolution</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Andr%C3%A9s_Bonifacio_photo_%28cropped%29.jpg">
+    <h3>Andress Bonifacio</h3>
+  </div>
+
+  <div class="card">
+    <div class="category">First President</div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/45/Emilio_Aguinaldo_ca._1919_%28Restored%29.jpg">
+    <h3>Emilio Aguinaldo</h3>
+  </div>
+
+</div>
+
+<h1>The Mnument of Philippines Heroes</h1>
+
+<div class="content">
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Rizal_Monument_%28Manila%2C_2024%29.jpg">
+    <h3>Rizal park</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/3/34/Lapu_Lapu_statue_at_Mactan_Shrine_2013.jpg"</img>
+    <h3>Mactan shrine</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://newsinfo.inquirer.net/files/2019/06/11luna.jpg">
+    <h3>Plaza Lucero in Cabanatuan City, Nueva Ecija</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Bonifacio_monument_caloocan.JPG">
+    <h3>Bonifacio Monument</h3>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/Emilio_Aguinaldo_Monument%2C_Kawit%2C_Cavite%2C_May_2023.jpg">
+    <h3>Emilio Aguinaldo Monument</h3>
+  </div>
+</div>
+
+<script>
+function goToPage(page) {
+  window.location.href = page;
+}
+</script>
+
+</body>
+</html>
